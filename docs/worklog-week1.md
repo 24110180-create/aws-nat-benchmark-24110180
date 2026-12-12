@@ -2,7 +2,7 @@
 - **Môn học:** Điện toán Đám mây (Cloud Computing)
 - **Đề tài:** Comparing NAT Instance and NAT Gateway on Cost, Performance, and Operations
 - **Sinh viên thực hiện:** Lê Anh Duy — MSSV: `24110180`
-- **Thời gian thực hiện:** 03/12/2026 – 12/12/2026 (Tổng cộng: **10.0 giờ**)
+- **Thời gian thực hiện:** 03/12/2026 – 12/12/2026 (Tổng cộng: **11.0 giờ**)
 
 | Ngày | Hạng mục công việc thực hiện | Kết quả / Minh chứng | Thời gian |
 | :--- | :--- | :--- | :---: |

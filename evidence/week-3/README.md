@@ -1,4 +1,4 @@
-# Week 3 Report: NAT Instance vs NAT Gateway Evaluation & Benchmarking
+# Week 3: NAT Instance vs NAT Gateway Evaluation & Benchmarking
 
 ## 1. Thông tin chung
 - **Sinh viên:** Lê Anh Duy

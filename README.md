@@ -14,10 +14,8 @@
 
 ## 1. Sơ đồ kiến trúc tổng kết
 
-![Sơ đồ kiến trúc tổng kết](architecture/architecture-diagram-end.png)
 
 - **Bản tổng kết toàn bài:** [`architecture/architecture-diagram-end.png`](architecture/architecture-diagram-end.png) | [`.drawio`](architecture/architecture-diagram-end.drawio) — gồm VPC `nat-benchmark-vpc` (`10.0.0.0/16`), 4 Subnets trên 2 AZ (`us-east-1a`, `us-east-1b`), `Internet Gateway`, `nat-instance` (`t3.nano`), `NAT Gateway` nét đứt *(đã xóa sau Tuần 3)*, `private-ec2` (`10.0.139.190`), `S3 Bucket` và `CloudWatch`.
-- **Bản hạ tầng nền Tuần 1:** [`architecture/architecture-diagram.png`](architecture/architecture-diagram.png) | [`.drawio`](architecture/architecture-diagram.drawio).
 
 ---
 
@@ -54,15 +52,27 @@
 
 ```text
 aws-nat-benchmark-24110180/
-├── architecture/                  # Sơ đồ kiến trúc Tuần 1 & Tổng kết (.png, .drawio)
-├── docs/                          # Báo cáo và Worklog từ Tuần 1 đến Tuần 4
-├── evidence/                      # Ảnh chụp minh chứng AWS Console, đo kiểm, dọn dẹp
+├── architecture/                         # Sơ đồ kiến trúc Sơ bộ & Tổng kết
+│   ├── architecture-diagram.drawio      
+│   ├── architecture-diagram.png         
+│   ├── architecture-diagram-end.drawio   
+│   └── architecture-diagram-end.png     
+├── docs/                                 # Báo cáo và Worklog từ Tuần 1 đến Tuần 4
+│   ├── report-week1.pdf
+│   ├── worklog-week1.md
+│   ├── report-week2.md
+│   ├── worklog-week2.md
+│   ├── report-week3.md
+│   ├── worklog-week3.md
+│   ├── report-week4.md                   # Báo cáo tổng kết toàn bài & Tuần 4
+│   └── worklog-week4.md
+├── evidence/                             # Ảnh chụp minh chứng AWS Console, đo kiểm, dọn dẹp
 │   ├── week-1/
 │   ├── week-2/
 │   ├── week-3/
 │   └── week-4/
 ├── scripts/
-│   └── setup-nat-instance.sh      # Script tự động tạo swap 1G, bật IP Forwarding & MASQUERADE
+│   └── setup-nat-instance.sh             # Script tự động tạo swap 1G, bật IP Forwarding & MASQUERADE
 └── README.md
 ```
 

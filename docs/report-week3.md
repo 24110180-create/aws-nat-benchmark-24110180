@@ -58,7 +58,7 @@
 ### Ảnh minh chứng (`evidence/week-3/`)
 - **Kết quả `iperf3` Upload/Download qua NAT Gateway:** [`05-nat-gateway-benchmark.png`](https://github.com/24110180-create/aws-nat-benchmark-24110180/blob/main/evidence/week-3/05-nat-gateway-benchmark.png)
 - **Chi tiết cấu hình `nat-gw-benchmark` trên AWS Console:** [`05a-nat-gateway-details.png`](https://github.com/24110180-create/aws-nat-benchmark-24110180/blob/main/evidence/week-3/05a-nat-gateway-details.png)
-- **Xác nhận giải phóng Elastic IP `54.210.155.145`:** [`06-eip-cleanup.png`](https://github.com/24110180-create/aws-nat-benchmark-24110180/blob/main/evidence/week-3/06-eip-cleanup.png)
+- **Xác nhận giải phóng Elastic IP `54.210.155.145`:** [`06-nat-gateway-cleanup.png`](https://github.com/24110180-create/aws-nat-benchmark-24110180/blob/main/evidence/week-3/06-eip-cleanup.png)
 
 ## 5. Kế hoạch Tuần 4
 

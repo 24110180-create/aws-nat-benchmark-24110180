@@ -11,7 +11,7 @@
 | 25/12/2026 | Viết và đẩy script tự động hóa cấu hình NAT Instance (`setup-nat-instance.sh`) lên repository | Script `setup-nat-instance.sh` (commit `1a5ed1f`, trạng thái `Verified`) | 1.0 giờ |
 | 25/12/2026 | Chuẩn bị công cụ đo (`swap` tạm `512 MiB`, cài `iperf3`) trên `private-ec2` (`10.0.139.190`); đo `ping` và `iperf3` (Upload/Download) qua `nat-instance` (`t3.nano`) | `ping` `0%` loss (`avg 1.263 ms`), Upload `294 Mbits/sec`, Download `99.2 Mbits/sec` (`334` Retr) | 2.0 giờ |
 | 25/12/2026 | Khởi tạo NAT Gateway `nat-gw-benchmark` (`nat-0eaa6437173d823e2`, Public IP `54.210.155.145`), chuyển route `0.0.0.0/0` trên `private-rt` và chạy bộ lệnh đo `ping`/`iperf3` | `ping` `0%` loss (`avg 1.204 ms`), Upload `355 Mbits/sec`, Download `179 Mbits/sec` (`0` Retr); ảnh `05-nat-gateway-benchmark.png`, `05a-nat-gateway-details.png` | 2.0 giờ |
-| 25/12/2026 | Dọn dẹp tài nguyên phát sinh phí: trả route `0.0.0.0/0` về `nat-instance` (`eni-038196de4df920871`), xóa `nat-gw-benchmark` và giải phóng Elastic IP `54.210.155.145` | Xác nhận `Elastic IP addresses released.` lúc `3:34 AM 12/25/2026`; ảnh `06-eip-cleanup.png` | 1.0 giờ |
+| 25/12/2026 | Dọn dẹp tài nguyên phát sinh phí: trả route `0.0.0.0/0` về `nat-instance` (`eni-038196de4df920871`), xóa `nat-gw-benchmark` và giải phóng Elastic IP `54.210.155.145` | Xác nhận `Elastic IP addresses released.` lúc `3:34 AM 12/25/2026`; ảnh `06-nat-gateway-cleanup.png` | 1.0 giờ |
 | 25/12/2026 | Tải toàn bộ ảnh minh chứng lên repo, soạn và chuẩn hóa `README.md`, báo cáo Tuần 3 và worklog Tuần 3 | Commit `539e9cf`, `9865b7d`, `bb377b0` (nhánh `main`, `Verified`), `report-week3.md` & `worklog-week3.md` | 1.5 giờ |
 | **Tổng** | | | **9.0 giờ** |
 

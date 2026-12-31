@@ -57,4 +57,4 @@ Ngay sau khi hoàn tất đo kiểm và chụp bằng chứng, các tài nguyên
 - **Ảnh bằng chứng (`evidence/week-3/`):**
   - `05-nat-gateway-benchmark.png` — Kết quả `iperf3` Upload/Download qua NAT Gateway (`ip-10-0-139-190`).
   - `05a-nat-gateway-details.png` — Chi tiết cấu hình `nat-gw-benchmark` trên AWS Console (Account ID, Region, ARN, IP, trạng thái `Available`, mốc thời gian tạo).
-  - `06-eip-cleanup.png` — Xác nhận giải phóng Elastic IP `54.210.155.145`.
+  - `06-nat-gateway-cleanup.png` — Xác nhận giải phóng Elastic IP `54.210.155.145`.

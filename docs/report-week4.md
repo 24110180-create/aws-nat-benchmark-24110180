@@ -100,5 +100,5 @@ Từ `private-ec2` (`10.0.139.190`) qua `nat-instance`:
 
 ## 8. Video demo & Khai báo sử dụng AI
 
-- **Video demo tổng kết (≤ 10 phút):** `[Đang hoàn thiện]`
+- **Video demo tổng kết (≤ 10 phút):** `[https://youtu.be/SDYatKsEJko?si=M_qAyd5xNuw6b20X]`
 - **Khai báo sử dụng AI:** Trong quá trình thực hiện đề tài, em có sử dụng Gemini để tham khảo kiến thức NAT Instance/NAT Gateway, chẩn đoán lỗi `OOM` trên `t3.nano`, hỗ trợ viết script `setup-nat-instance.sh`, dựng mã XML sơ đồ kiến trúc tổng kết và định dạng các báo cáo/worklog Markdown. Toàn bộ tài nguyên AWS, thao tác cấu hình, đo kiểm hiệu năng, dọn dẹp EIP và chụp minh chứng đều do em trực tiếp thực hiện trên AWS Learner Lab (`us-east-1`).

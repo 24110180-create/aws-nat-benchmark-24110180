@@ -8,7 +8,7 @@
 | **Giảng viên hướng dẫn** | Huỳnh Xuân Phụng |
 | **Môi trường** | AWS Learner Lab (`6546-5439-3318`, Region `us-east-1`) |
 | **Ngày cập nhật** | `01/01/2027` |
-| **Video demo tổng kết (≤ 10 phút)** | `[Đang hoàn thiện]` |
+| **Video demo tổng kết** | https://youtu.be/SDYatKsEJko?si=M_qAyd5xNuw6b20X |
 
 ---
 
